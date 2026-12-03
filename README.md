@@ -4,7 +4,15 @@ Browser Back/Forward and multi-tab simulator with per-tab history, a full action
 
 **[Live Demo](https://balajiyaswanth1.github.io/browser-history-tab-engine/)**
 
-![Screenshot](screenshot.png)
+## Screenshots
+
+![Screenshot 1](Screenshot%202026-12-04%20022404.png)
+
+![Screenshot 2](Screenshot%202026-12-04%20022456.png)
+
+![Screenshot 3](Screenshot%202026-12-04%20022531.png)
+
+![Screenshot 4](Screenshot%202026-12-04%20022554.png)
 
 ## About
 
