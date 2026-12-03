@@ -2,7 +2,7 @@
 
 Browser Back/Forward and multi-tab simulator with per-tab history, a full action log, and automatic consistency checks after every action.
 
-**[Live Demo](https://YOUR-USERNAME.github.io/browser-history-tab-engine/)**
+**[Live Demo](https://balajiyaswanth1.github.io/browser-history-tab-engine/)**
 
 ![Screenshot](screenshot.png)
 
@@ -57,7 +57,7 @@ No install or build step is needed.
 2. Open `index.html` in any modern browser
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/browser-history-tab-engine.git
+git clone https://github.com/BALAJIYASWANTH1/browser-history-tab-engine.git
 cd browser-history-tab-engine
 ```
 
@@ -85,4 +85,4 @@ browser-history-tab-engine/
 
 ## Author
 
-Your Name, [GitHub](https://github.com/YOUR-USERNAME)
+CH.BALAJI YASWANTH REDDY, [GitHub](https://github.com/BALAJIYASWANTH1)
